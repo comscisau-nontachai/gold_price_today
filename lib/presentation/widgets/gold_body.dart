@@ -3,7 +3,6 @@ import 'package:gold_price_today/presentation/widgets/currency_card_item.dart';
 import 'package:gold_price_today/presentation/widgets/gold_card_item.dart';
 import 'package:gold_price_today/presentation/widgets/gold_date.dart';
 import 'package:gold_price_today/presentation/widgets/gold_graph_card.dart';
-import 'package:gold_price_today/presentation/widgets/trading_view_chart.dart';
 
 class GoldBody extends StatefulWidget {
   const GoldBody({super.key});

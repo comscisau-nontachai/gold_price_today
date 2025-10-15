@@ -4,7 +4,6 @@ import 'package:flutter_svg/svg.dart';
 import 'package:gold_price_today/core/constants/app_constants.dart';
 import 'package:gold_price_today/presentation/provider/gold_provider.dart';
 import 'package:gold_price_today/presentation/widgets/gold_body.dart';
-import 'package:google_fonts/google_fonts.dart';
 
 class GoldScreen extends ConsumerWidget {
   const GoldScreen({super.key});
