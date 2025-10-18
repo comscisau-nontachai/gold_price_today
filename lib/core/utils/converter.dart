@@ -9,6 +9,13 @@ extension StringExtensions on int{
   }
 }
 
+extension StringExtensionsDouble on double{
+  convertToStringWithComma(){
+    final formatter = NumberFormat('#,##0.00');
+    return formatter.format(this);
+  }
+}
+
 // Extend Widget to add padding easily
 extension WidgetPaddingExtension on Widget {
   Widget withPadding([double value = 8.0]) {

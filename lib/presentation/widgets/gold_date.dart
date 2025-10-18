@@ -1,19 +1,22 @@
 import 'package:flutter/material.dart';
+import 'package:gold_price_today/data/models/gold_price_model.dart';
 
 class GoldDate extends StatelessWidget {
-  const GoldDate({super.key});
+  const GoldDate({super.key, required this.goldPriceLast});
+
+  final GoldPriceModel goldPriceLast;
 
   @override
   Widget build(BuildContext context) {
-    return const Row(
+    return Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
               Text(
-                "18 พฤษภาคม 2565",
+                goldPriceLast.date,
                 style: TextStyle(fontSize: 16, color: Colors.grey),
               ),
               Text(
-                'เวลา 16:37 น.',
+                goldPriceLast.updateTime,
                 style: TextStyle(fontSize: 16, color: Colors.grey),
               ),
             ],

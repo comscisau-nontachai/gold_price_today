@@ -33,6 +33,7 @@ class _TradingViewChartState extends State<TradingViewChart> {
     <body>
       <iframe
         src="https://s.tradingview.com/widgetembed/?frameElementId=tradingview_chart&symbol=OANDA%3AXAUUSD&interval=D&hidesidetoolbar=0&symboledit=1&saveimage=1&toolbarbg=f1f3f6&studies=[]&style=1&timezone=Etc%2FUTC&withdateranges=1&hideideas=1&locale=en&theme=light"
+        &interval=60
         width="100%"
         height="100%"
         frameborder="0"
