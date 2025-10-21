@@ -18,13 +18,11 @@ class _GoldScreenState extends ConsumerState<GoldScreen> {
   @override
   void initState() {
     super.initState();
-  
   }
 
   @override
   Widget build(BuildContext context) {
-
-    ref.listen(goldPriceLastedProvider, (previouse , next){
+    ref.listen(goldPriceLastedProvider, (previouse, next) {
       setState(() {
         isLoading = next.isLoading;
       });
@@ -62,13 +60,15 @@ class _GoldScreenState extends ConsumerState<GoldScreen> {
               color: Colors.grey.withValues(alpha: 0.6),
               borderRadius: BorderRadius.circular(50),
             ),
-            child: IconButton(onPressed: () {
-              ref.refresh(goldPriceLastedProvider);
-            }, icon: Image.asset("assets/icons/ic_refresh.png")),
+            child: IconButton(
+              onPressed: () {
+                ref.refresh(goldPriceLastedProvider);
+              },
+              icon: Image.asset("assets/icons/ic_refresh.png"),
+            ),
           ),
         ),
       ],
     );
   }
 }
-
