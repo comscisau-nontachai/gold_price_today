@@ -10,7 +10,7 @@ class GoldPriceModel extends GoldPrice{
 
 
     return GoldPriceModel(
-      date: json['response']['date'] ?? '-',
+      date: json['response']['update_date'] ?? '-',
       updateTime: json['response']['update_time'] ?? '-',
       buy: json['response']['price']['gold']['buy'],
       sell: json['response']['price']['gold']['sell'],
@@ -23,7 +23,7 @@ class GoldPriceModel extends GoldPrice{
 
 /*  "status": "success",
     "response": {
-        "date": "16 ตุลาคม 2568",
+        "update_date": "16 ตุลาคม 2568",
         "update_time": "เวลา 14:20 น.",
         "price": {
             "gold": {

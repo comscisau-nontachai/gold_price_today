@@ -18,6 +18,10 @@ if (keystorePropertiesFile != null) {
     FileInputStream(keystorePropertiesFile).use { keystoreProperties.load(it) }
 }
 
+val admobAppId = keystoreProperties.getProperty("ADMOB_APP_ID")
+    ?.takeIf { it.isNotBlank() }
+    ?: error("ADMOB_APP_ID is required in android/local.properties")
+
 android {
     namespace = "com.startwithn.goldpricetoday"
     compileSdk = flutter.compileSdkVersion
@@ -33,6 +37,7 @@ android {
     }
 
     defaultConfig {
+        manifestPlaceholders["ADMOB_APP_ID"] = admobAppId
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
         applicationId = "com.startwithn.goldpricetoday"
         // You can update the following values to match your application needs.
